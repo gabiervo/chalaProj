@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image carousel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  
+
+  <main class="carousel" aria-roledescription="carousel" aria-label="Landscapes">
+
+    <div class="topHeader">
+      <div class="upperHeader">
+        <div class="leaves" style="height: auto; display:flex; align-items: center;">
+          <button class="leave"><img src="less-than-solid-full.svg" width="20" alt=""></button>
+          <img src="less-than-solid-full.svg" width="20" alt="" style="opacity: 0;">
+        </div>
+        
+        <p id="cart">Carteira</p>
+
+        <div class="rightButtons">
+          <button class="share"><img src="share.svg" alt="" width="20"></button>
+          <button class="more"><img src="more.svg" alt="" width="20" style="margin-left: 10px;"></button>
+        </div>
+
+      </div>
+
+      <div class="thumbs">
+        <button type="button" aria-label="Show image 1"> <p>Frente</p> </button>
+
+        <button type="button" aria-label="Show image 2"> <p>Verso</p> </button>
+
+        <button type="button" aria-label="Show image 3"> <p>QR Code</p> </button>
+      </div>  
+    </div>
+
+    <div class="viewport" style="display: flex; flex-direction:column; align-items: center;">
+      <div class="track" tabindex="0" aria-label="Swipe or use arrow keys to change image">
+        <img src="image1.svg" width="340" height="476" alt="Mountains at dawn">
+        <img src="image2.svg" width="340" height="476" alt="Sea at midday">
+        <img src="image3.svg" width="340" height="476" alt="Forest at night">
+      </div>
+      <p id="lastUpdate" style="margin-top: 30px;"></p>
+    </div>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
